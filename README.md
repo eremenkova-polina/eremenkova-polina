@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Polina Eremenkova 👋
 
-<!--
-**eremenkova-polina/eremenkova-polina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring IT Project Manager | School 21 Student
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm at the beginning of my journey in IT, exploring how digital products are built and how projects are organized. I am starting my studies at School 21 and learning the foundations of IT project management alongside software development.
+
+## Currently Learning
+
+- Agile and Scrum
+- Kanban
+- Project planning and team collaboration
+- Software development fundamentals
+
+## Portfolio
+
+Coming soon.
