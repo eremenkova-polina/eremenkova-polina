@@ -1,5 +1,7 @@
-![Polina Eremenkova](<./технологичный личный бренд.png>)
 
+<p align="center">
+  <img src="https://github.com/eremenkova-polina/eremenkova-polina/blob/main/технологичный%20личный%20бренд.png?raw=true" alt="Polina Eremenkova — Aspiring Product Manager" width="100%">
+</p>
 
 
 ## About Me
