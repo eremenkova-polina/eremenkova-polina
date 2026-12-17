@@ -1,7 +1,4 @@
-
-<p align="center">
-  <img src="./banner.png" alt="Polina Eremenkova — Aspiring Product Manager" width="100%">
-</p>
+![Polina Eremenkova](./banner.png)
 
 
 
