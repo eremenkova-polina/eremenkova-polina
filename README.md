@@ -1,4 +1,4 @@
-![Polina Eremenkova](./banner.png)
+![Polina Eremenkova](<./технологичный личный бренд.png>)
 
 
 
