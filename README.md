@@ -1,7 +1,9 @@
 
-# Hi, I'm Polina Eremenkova 👋
+<p align="center">
+  <img src="./banner.png" alt="Polina Eremenkova — Aspiring Product Manager" width="100%">
+</p>
 
-### Aspiring Product Manager | Software Engineering Student | School 21
+
 
 ## About Me
 
